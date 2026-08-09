@@ -1,0 +1,95 @@
+body {
+    /* A deep, cinematic midnight gradient */
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    place-items: center;
+    display: grid;
+    margin: 0;
+    min-height: 100vh;
+    color: #e0e6ed; /* Soft white so your "Enter number" labels are visible */
+}
+
+#main {
+    /* Sleek, modern dark surface for the calculator */
+    background-color: #1a1a2e;
+    width: 500px;
+    text-align: center;
+    padding: 15px;
+    border-radius: 20px;   
+    border: 1px solid #302b63; /* Subtle edge lighting */
+    box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+button {
+    /* Sleek dark buttons with light text */
+    color: #a4b1cd;
+    background-color: #16213e;
+    padding: 10px;
+    border-radius: 20px;
+    width: 100px;
+    border: 1px solid #233154; 
+    font-weight: bold;
+}
+
+button:hover {
+    transform: scale(1.15);
+    transition: 0.3s;
+    cursor: pointer;
+    /* Creative touch: Neon Cyber-Cyan instead of flat green */
+    background-color: #00e5ff;
+    color: #000;
+    border-color: #00e5ff;
+    /* Glowing neon shadow */
+    box-shadow: 0px 10px 25px rgba(0, 229, 255, 0.5);
+}
+
+#resetbutton:hover {
+    /* Creative touch: Neon Pink/Red for the reset button */
+    background-color: #ff2a5f !important;
+    color: white !important;
+    border-color: #ff2a5f !important;
+    /* Glowing neon red shadow */
+    box-shadow: 0px 10px 25px rgba(255, 42, 95, 0.5) !important;
+}
+
+input {
+    width: 180px;
+    padding: 7px;
+    border-radius: 20px;
+    /* Dark input fields that pop */
+    background-color: #000000;
+    color: #00e5ff; /* The numbers you type will glow cyan! */
+    border: 2px solid #233154;
+    text-align: center;
+    font-weight: bold;
+}
+
+input:hover, input:focus {
+    transform: scale(1.10);
+    transition: 0.3s;
+    outline: none;
+    border-color: #00e5ff; /* Highlights the border on hover */
+    box-shadow: 0px 10px 20px rgba(0, 229, 255, 0.2);
+}
+
+h1 {
+    /* Glowing neon aesthetic for your cursive header */
+    color: #00e5ff;
+    font-family: cursive;
+    background-color: #16213e;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    border: 1px solid #00e5ff;
+    box-shadow: 0px 0px 15px rgba(0, 229, 255, 0.3);
+}
+
+#external {
+    display: flex;
+    gap: 5px;
+    margin-left: 95px;
+}
+
+#button {
+    display: flex;
+    gap: 5px;
+}

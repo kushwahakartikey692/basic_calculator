@@ -1,0 +1,80 @@
+body{
+    background: linear-gradient(135deg, rgb(88, 199, 97), rgb(8, 130, 132));
+    place-items: center;
+    display: grid;
+    margin: 0;
+    min-height: 100vh;
+}
+#main{
+    background-color: #284f27;
+    width: 500px;
+    text-align: center;
+    padding: 15px;
+    border-radius: 20px; 
+    box-shadow: 0px 15px 25px black;  
+}
+
+button{
+    color: black;
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px;
+    width: 100px;
+}
+
+button:hover{
+    transform: scale(1.15);
+    transition: 0.3s;
+    cursor: pointer;
+    background-color: green;
+    color: white;
+     box-shadow: 0px 10px 25px rgb(0, 0, 0);
+}
+
+#resetbutton:hover{
+    background-color: red !important;
+    color: white !important;
+     box-shadow: 0px 10px 25px rgb(0, 0, 0);
+}
+
+
+input{
+    width: 180px;
+    padding: 7px;
+    border-radius: 20px;
+    text-align: center;
+
+}
+
+input:hover{
+    transform: scale(1.10);
+    transition: 0.3s;
+    box-shadow: 0px 10px 25px rgb(0, 0, 0);
+}
+
+h1{
+    color: white;
+    font-family: cursive;
+    background-color: yellowgreen;
+    padding: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0px 10px 12px rgb(0, 0, 0);
+}
+
+
+#external{
+    display: flex;
+    gap: 5px;
+    margin-left: 95px;
+}
+
+#button{
+    display: flex;
+    gap: 5px;
+}
+
+label,p{
+    color: white;
+}
+

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" id="themeid">
+    <script src="script.js"></script>
+    <title>Simple Calculator</title>
+</head>
+<body>
+    
+
+    <h1>Simple Calculator</h1>
+    <div id="main">
+        <label for="">Enter number</label>
+        <br>
+        <input type="text" id="num1" placeholder="Enter number only">
+        <br><br>
+         <label for="">Enter number</label>
+        <br>
+        <input type="text" id="num2" placeholder="Enter number only">
+        <br>
+        <label for="">Number for Counter</label>
+        <br>
+        <input type= "text" id="counter" value="0">
+        <br>
+
+        <p>Result: <span id="result"></span></p>
+<div id="button">
+        <button onclick="resultadd(); return false;">Add</button>
+        
+        <button onclick="resultdiff(); return false;">Difference</button>
+        
+        <button onclick="resultmul(); return false;">Product</button>
+        
+        <button onclick="resulltdiv(); return false;">Division</button>
+        
+        <button onclick="Number(document.getElementById('counter').value++);return false;">Increment</button>
+        
+        <button onclick="Number(document.getElementById('counter').value--); return false;">Decrement</button>
+        
+        </div>
+        <br>
+        <div id="external">
+        <button onclick="fact(); return false;">Factorial</button>
+        <button onclick="square(); return false;">Square</button>
+        <button onclick="cube(); return false;">Cube</button>
+        </div>
+        <br>
+        <button onclick="light(); return false;" id="togglebutton"><span id="mode">Dark</span></button>
+        <br><br>
+        <button onclick="rest();" id="resetbutton">Reset</button>
+    
+    
+        <br><br>
+
+    </div>
+
+    <script>
+        function resultadd(){
+            let a = Number(document.getElementById('num1').value);
+            let b = Number(document.getElementById('num2').value);
+            let sum = a+b;
+            document.getElementById('result').innerText = sum;
+
+        }
+
+        function resultdiff(){
+            let a = Number(document.getElementById('num1').value);
+            let b = Number(document.getElementById('num2').value);
+            let dif = a-b;
+            document.getElementById('result').innerText = dif;
+
+        }
+
+        function resultmul(){
+            let a = Number(document.getElementById('num1').value);
+            let b = Number(document.getElementById('num2').value);
+            let pro = a*b;
+            document.getElementById('result').innerText = pro; 
+        }
+
+        function resulltdiv(){
+            let a = Number(document.getElementById('num1').value);
+            let b = Number(document.getElementById('num2').value);
+            let div = a/b;
+            document.getElementById('result').innerText = div;
+        }
+        function rest(){
+            document.getElementById('num1').value = "";
+            document.getElementById('num2').value = "";
+            document.getElementById('result').innerText = "";
+            document.getElementById('counter').value = 0;
+
+        }
+    </script>
+</body>
+</html>
